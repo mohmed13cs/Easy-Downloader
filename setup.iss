@@ -1,7 +1,7 @@
 [Setup]
 AppId={{7E3B1C52-4A8D-4F6E-9C21-EA5D0D0A1001}
 AppName=Easy Downloader
-AppVersion=1.0.0
+AppVersion=1.1.0
 DefaultDirName={localappdata}\Programs\Easy Downloader
 DisableDirPage=no
 DisableProgramGroupPage=yes
@@ -19,7 +19,6 @@ WizardStyle=modern
 Source: "server.pyw"; DestDir: "{app}"; Flags: ignoreversion
 Source: "setup_env.cmd"; DestDir: "{app}"; Flags: ignoreversion
 Source: "stop_server.ps1"; DestDir: "{app}"; Flags: ignoreversion
-Source: "spotify_login.py"; DestDir: "{app}"; Flags: ignoreversion
 Source: "app.ico"; DestDir: "{app}"; Flags: ignoreversion
 Source: "Easy Downloader Extension\*"; DestDir: "{app}\Easy Downloader Extension"; Flags: ignoreversion recursesubdirs
 

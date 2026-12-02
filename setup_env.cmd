@@ -9,5 +9,5 @@ if not defined PY (
 )
 %PY% -m venv venv >> install.log 2>&1
 venv\Scripts\python.exe -m pip install --upgrade pip >> install.log 2>&1
-venv\Scripts\python.exe -m pip install fastapi uvicorn yt-dlp imageio-ffmpeg librespot requests >> install.log 2>&1
+venv\Scripts\python.exe -m pip install fastapi uvicorn yt-dlp imageio-ffmpeg >> install.log 2>&1
 exit /b %ERRORLEVEL%
