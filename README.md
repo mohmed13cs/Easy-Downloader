@@ -1,34 +1,63 @@
+<div dir="rtl">
+
 # Easy Downloader 📥
 
 أداة مجانية وخفيفة لتحميل الصوت والفيديو بضغطة زر مباشرة من متصفحك (Chrome / Brave / Edge) بدون إعلانات أو مواقع وسيطة.
 
-A free, lightweight browser extension & local downloader for saving audio and video directly from your browser with one click—no ads, no third-party websites.
-
----
-
-### ✨ وش يميز Easy Downloader عن غيره؟ / Why It's Different
-- **بدون مواقع وسيطة أو إعلانات (Zero Ads & Popups):** التحميل يتم محلياً على جهازك مباشرة بأعلى سرعة وجودة.
+### ✨ وش يميز Easy Downloader عن غيره؟
+- **بدون مواقع وسيطة أو إعلانات:** التحميل يتم محلياً على جهازك مباشرة بأعلى سرعة وجودة.
 - **تحميل سريع ومباشر:** يدعم التحميل الفوري من أشهر المنصات بأعلى دقة متاحة.
 - **تحكم كامل ومفصول:** مسارات حفظ مستقلة للصوت والفيديو، صيغ متعددة (`MP3, M4A, WAV` / `MP4, MKV, WEBM`)، واختصارات كيبورد سريعة (`Alt+A` للصوت و `Alt+V` للفيديو).
 - **واجهة عصرية ثنائية اللغة:** يدعم العربية والإنجليزية بالكامل، مع إزالة نظيفة من إعدادات Windows بضغطة زر.
 
----
+### 🌐 المنصات المدعومة
+- **YouTube** (صوت + فيديو)
+- **TikTok** (صوت + فيديو)
+- **Instagram** (صوت + فيديو)
+- **SoundCloud** (صوت)
 
-### 🌐 المنصات المدعومة / Supported Platforms
-- **YouTube** (صوت + فيديو / Audio & Video)
-- **TikTok** (صوت + فيديو / Audio & Video)
-- **Instagram** (صوت + فيديو / Audio & Video)
-- **SoundCloud** (صوت / Audio)
-
----
-
-### 🚀 طريقة التثبيت / Installation (Windows)
-1. حمّل ملف التثبيت من هنا: **[Download Easy_Downloader_Setup.exe](https://github.com/YOUR-USERNAME/Easy-Downloader/releases/latest)**
+### 🚀 طريقة التثبيت (Windows)
+1. حمّل ملف التثبيت من هنا: **[تحميل Easy_Downloader_Setup.exe](https://github.com/mohmed13cs/Easy-Downloader/releases/latest)**
 2. شغّل الملف وأكمل خطوات التثبيت (لا يحتاج صلاحيات أدمن).
 3. عند الانتهاء سيفتح لك مجلد الإضافة تلقائياً؛ افتح في متصفحك الرابط `chrome://extensions` (أو `brave://extensions`).
 4. فعّل **Developer mode** من الأعلى، اضغط **Load unpacked**، واختر مجلد `Easy Downloader Extension`.
 
+### 🗑️ الإزالة
+يمكنك إزالة الأداة بالكامل في أي وقت من خلال زر **إزالة الأداة** داخل إعدادات الإضافة أو عبر **إعدادات Windows > التطبيقات**.
+
+</div>
+
+<br>
+
 ---
 
-### 🗑️ الإزالة / Uninstall
-يمكنك إزالة الأداة بالكامل في أي وقت من خلال زر **إزالة الأداة / Uninstall** داخل إعدادات الإضافة أو عبر **Windows Settings > Apps**.
+<br>
+
+<div dir="ltr">
+
+# Easy Downloader 📥
+
+A free, lightweight browser extension & local downloader for saving audio and video directly from your browser (Chrome / Brave / Edge) with one click—no ads, no third-party websites.
+
+### ✨ Why It's Different
+- **Zero Ads & Popups:** Downloads run locally on your PC at maximum speed and quality without sketchy third-party sites.
+- **Fast & Direct Downloads:** Instant extraction from popular platforms in the highest available resolution.
+- **Separate Full Control:** Independent save folders for audio and video, multiple formats (`MP3, M4A, WAV` / `MP4, MKV, WEBM`), and quick keyboard shortcuts (`Alt+A` for Audio and `Alt+V` for Video).
+- **Modern Bilingual UI:** Full Arabic and English interface support, plus a clean one-click uninstaller via Windows Settings.
+
+### 🌐 Supported Platforms
+- **YouTube** (Audio & Video)
+- **TikTok** (Audio & Video)
+- **Instagram** (Audio & Video)
+- **SoundCloud** (Audio)
+
+### 🚀 Installation (Windows)
+1. Download the installer here: **[Download Easy_Downloader_Setup.exe](https://github.com/mohmed13cs/Easy-Downloader/releases/latest)**
+2. Run the installer and follow the setup steps (no administrator privileges required).
+3. Once finished, the extension folder will open automatically; open `chrome://extensions` (or `brave://extensions`) in your browser.
+4. Enable **Developer mode** at the top right, click **Load unpacked**, and select the `Easy Downloader Extension` folder.
+
+### 🗑️ Uninstall
+You can completely remove the tool anytime using the **Uninstall** button inside the extension's Advanced Settings or via **Windows Settings > Apps**.
+
+</div>
