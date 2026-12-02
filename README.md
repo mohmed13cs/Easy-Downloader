@@ -1,4 +1,3 @@
-Markdown
 <div dir="rtl">
 
 # Easy Downloader 📥
@@ -17,7 +16,6 @@ Markdown
 - **YouTube** (صوت + فيديو)
 - **TikTok** (صوت + فيديو)
 - **Instagram** (صوت + فيديو)
-- **SoundCloud** (صوت)
 
 ### 🚀 طريقة التثبيت (Windows)
 1. حمّل ملف التثبيت من هنا: **[تحميل Easy_Downloader_Setup.exe](https://github.com/mohmed13cs/Easy-Downloader/releases/latest)**
@@ -27,6 +25,8 @@ Markdown
 
 ### 🗑️ الإزالة
 يمكنك إزالة الأداة بالكامل في أي وقت من خلال زر **إزالة الأداة** داخل إعدادات الإضافة أو عبر **إعدادات Windows > التطبيقات**.
+
+> *إخلاء مسؤولية: هذه الأداة مخصصة للاستخدام الشخصي فقط، والمستخدم هو المسؤول الوحيد عن المحتوى الذي يقوم بتحميله.*
 
 </div>
 
@@ -54,7 +54,6 @@ A free, lightweight browser extension & local downloader for saving audio and vi
 - **YouTube** (Audio & Video)
 - **TikTok** (Audio & Video)
 - **Instagram** (Audio & Video)
-- **SoundCloud** (Audio)
 
 ### 🚀 Installation (Windows)
 1. Download the installer here: **[Download Easy_Downloader_Setup.exe](https://github.com/mohmed13cs/Easy-Downloader/releases/latest)**
@@ -64,5 +63,7 @@ A free, lightweight browser extension & local downloader for saving audio and vi
 
 ### 🗑️ Uninstall
 You can completely remove the tool anytime using the **Uninstall** button inside the extension's Advanced Settings or via **Windows Settings > Apps**.
+
+> *Disclaimer: This tool is intended for personal use only. Users are solely responsible for the content they download.*
 
 </div>
